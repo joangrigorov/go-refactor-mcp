@@ -3,7 +3,7 @@ module github.com/joangrigorov/go-refactor-mcp
 go 1.26.0
 
 require (
-	github.com/mark3labs/mcp-go v1.6.0
+	github.com/mark3labs/mcp-go v1.7.0
 	golang.org/x/mod v0.43.0
 	golang.org/x/tools v0.53.0
 )
